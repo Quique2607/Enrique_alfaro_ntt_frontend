@@ -27,9 +27,13 @@ export const Users = () => {
             <h2 className="font-semibold text-lg">
               {user.name.first} {user.name.last}
             </h2>
+            <p className="text-gray-500 text-sm">{user.gender}</p>
             <p className="text-gray-500 text-sm">{user.email}</p>
             <p className="text-gray-400 text-xs">
               {user.location.city}, {user.location.country}
+            </p>
+            <p className="text-gray-400 text-xs">
+              {user.dob.date}
             </p>
           </div>
         ))}
